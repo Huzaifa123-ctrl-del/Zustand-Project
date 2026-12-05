@@ -1,75 +1,40 @@
-# React + TypeScript + Vite
+# ✅ Habit Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and clean **Habit Tracker** built with **React + Zustand + TypeScript**.
 
-Currently, two official plugins are available:
+Track your daily & weekly habits, mark them complete, and save your progress automatically with **localStorage** — no backend, no setup, just open and start building better habits.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📅 **Daily & Weekly Habits** — Create habits for every day or specific days of the week
+- ✅ **One-Click Complete** — Mark habits done / undone easily
+- 💾 **Auto-Save with localStorage** — Your progress never gets lost, even after refresh
+- 📊 **Progress Tracking** — See your streaks and completion at a glance
+- ➕ **Add / Edit / Delete Habits** — Full control over your routine
+- 🎨 **Clean & Minimal UI** — Focus on habits, not clutter
+- ⚡ **Fast State with Zustand** — Lightweight, simple and scalable state management
+- 🔒 **100% Private** — Everything stays in your browser
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| Tech | Use |
+| :--- | :--- |
+| **React** | UI / Components |
+| **TypeScript** | Type-safe code |
+| **Zustand** | Global state management |
+| **localStorage** | Persistent storage |
+| **Vite** | Fast dev server & build |
+| **Tailwind CSS / CSS** | Styling |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🚀 Getting Started
 
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+### 1. Clone the repo
+```bash
+https://github.com/Huzaifa123-ctrl-del/Zustand-Project
+cd habit-tracker
